@@ -1,4 +1,8 @@
 
+
+
+
+
 ![online voting system class diagram2](https://user-images.githubusercontent.com/112860901/192700304-f112c083-26e6-4bea-846b-3ab99b761635.png)
 
 ![atm use case](https://user-images.githubusercontent.com/112860901/192693168-a8a0ecfe-5838-4274-b4dd-0cef6f7aa39c.png)
