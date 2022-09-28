@@ -1,4 +1,6 @@
 
+![online voting system class diagram2](https://user-images.githubusercontent.com/112860901/192700304-f112c083-26e6-4bea-846b-3ab99b761635.png)
+
 ![atm use case](https://user-images.githubusercontent.com/112860901/192693168-a8a0ecfe-5838-4274-b4dd-0cef6f7aa39c.png)
 ![ONLINE VOTING SYSTEM](https://user-images.githubusercontent.com/112860901/192412052-8451a6e
 ![online airline class diagram](https://user-images.githubusercontent.com/112860901/192694177-b8849d21-f0bb-4054-ad90-9431a4199cb4.png)
